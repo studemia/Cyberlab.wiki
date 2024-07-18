@@ -1,5 +1,9 @@
 Welcome to the Cyberlab wiki!
 
+Caution if you do not have scripts running permission make Powershell exception !!!!!!!!!!
+
+#Set-ExecutionPolicy Unrestricted
+
 
 
 Prerequisites:
@@ -52,12 +56,23 @@ Run the script by typing the following command:
 .\Install-KaliWSL.ps1
 
 
+After installation you have to reboot your computer and you will see asking kali username and password where You need to enter it 
 
 
 
 
+How to access GUI 
 
+Install Win-KeX
+Inside of Kali WSL, install Win-KeX via:
 
+kali@kali:~$ sudo apt update
+kali@kali:~$
+kali@kali:~$ sudo apt install -y kali-win-kex
+
+After installing above command 
+
+type : sudo win-kex and it will ask your kali password .
 
 
 
