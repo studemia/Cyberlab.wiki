@@ -1,0 +1,13 @@
+Welcome to the Cyberlab wiki!
+
+## `**Explanation**`
+
+# Check-WindowsVersion: Ensures the Windows version is 1903 or higher. If not, it exits with a message.
+# Enable-WSL: Enables the WSL and Virtual Machine Platform features.
+# Set-WSL2Default: Sets WSL 2 as the default version.
+# Install-LinuxKernel: Downloads and installs the Linux kernel update package.
+# Install-KaliLinux: Installs Kali Linux using the WSL installation command.
+# Launch-KaliLinux: Launches the installed Kali Linux.
+# Install-WSLComponents: Orchestrates the installation steps in sequence.
+# Administrative Privileges Check: Ensures the script is run with administrative privileges.
+# Start the Installation Process: Calls the main function to begin the installation.
