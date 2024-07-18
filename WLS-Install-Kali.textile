@@ -1,5 +1,14 @@
 Welcome to the Cyberlab wiki!
 
+
+
+Prerequisites:
+
+Ensure Windows 10 version 1903 or higher is installed.
+Enable Windows Subsystem for Linux (WSL) and Virtual Machine Platform features.
+Install the latest Linux kernel update package for WSL 2.
+
+
 ## `**Explanation**`
 
 # Check-WindowsVersion: Ensures the Windows version is 1903 or higher. If not, it exits with a message.
