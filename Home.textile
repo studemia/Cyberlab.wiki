@@ -11,3 +11,51 @@ Welcome to the Cyberlab wiki!
 # Install-WSLComponents: Orchestrates the installation steps in sequence.
 # Administrative Privileges Check: Ensures the script is run with administrative privileges.
 # Start the Installation Process: Calls the main function to begin the installation.
+
+Step-by-Step Guide
+
+Step 1: Open PowerShell as Administrator
+Search for PowerShell:
+Click on the Start Menu and type PowerShell.
+Run as Administrator:
+Right-click on Windows PowerShell and select Run as administrator.
+Step 2: Create the PowerShell Script File
+Open a Text Editor:
+
+You can use Notepad, Notepad++, or any text editor.
+Copy the Script:
+
+Copy the entire script provided above.
+Save the Script File:
+
+Save the file with a .ps1 extension, e.g., Install-KaliWSL.ps1.
+Step 3: Run the PowerShell Script
+Navigate to the Script Directory:
+
+In the PowerShell window (running as Administrator), use cd to navigate to the directory where you saved the Install-KaliWSL.ps1 script.
+
+cd path\to\your\script
+
+
+Run the Script:
+
+Run the script by typing the following command:
+.\Install-KaliWSL.ps1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
