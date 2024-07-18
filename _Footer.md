@@ -1,1 +1,1 @@
-student Academia inc 
+Student Academia inc | www.studemia.com
