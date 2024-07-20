@@ -25,14 +25,15 @@ Install the latest Linux kernel update package for WSL 2.
 # Administrative Privileges Check: Ensures the script is run with administrative privileges.
 # Start the Installation Process: Calls the main function to begin the installation.
 
-Step-by-Step Guide
+Step-by-Step Guide to run scripts 
 
 Step 1: Open PowerShell as Administrator
 Search for PowerShell:
 Click on the Start Menu and type PowerShell.
 Run as Administrator:
 Right-click on Windows PowerShell and select Run as administrator.
-Step 2: Create the PowerShell Script File
+Step 2: # Set-ExecutionPolicy Unrestricted
+Step 3: Create the PowerShell Script File
 Open a Text Editor:
 
 You can use Notepad, Notepad++, or any text editor.
@@ -42,12 +43,12 @@ Copy the entire script provided above.
 Save the Script File:
 
 Save the file with a .ps1 extension, e.g., Install-KaliWSL.ps1.
-Step 3: Run the PowerShell Script
+Step 4: Run the PowerShell Script
 Navigate to the Script Directory:
 
 In the PowerShell window (running as Administrator), use cd to navigate to the directory where you saved the Install-KaliWSL.ps1 script.
 
-cd path\to\your\script
+cd path\to\your\script --Your File path
 
 
 Run the Script:
@@ -56,8 +57,19 @@ Run the script by typing the following command:
 .\Install-KaliWSL.ps1
 
 
-After installation you have to reboot your computer and you will see asking kali username and password where You need to enter it 
+After installation you have to reboot your computer and you will see asking kali username and password where You need to enter it if not username and password option is giving you reopen poweshell with admin previllege and run below command 
 
+Quick Method
+Our recommended method to get Kali running on WSL 2:
+
+Open a administrator command prompt and run:
+          #dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+          #dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all
+Restart when prompt
+Download and install the WSL 2 Linux Kernel from here: aka.ms/wsl2kernel
+         #Restart
+Open a command prompt and run:
+         wsl --set-default-version 2
 
 
 
