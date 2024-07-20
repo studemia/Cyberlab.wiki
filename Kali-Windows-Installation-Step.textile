@@ -69,7 +69,10 @@ Restart when prompt
 Download and install the WSL 2 Linux Kernel from here: aka.ms/wsl2kernel
          #Restart
 Open a command prompt and run:
-         wsl --set-default-version 2
+         #wsl --set-default-version 2
+
+
+ Now Type only word #kali it will prompt you to enter username unix and password 
 
 
 
